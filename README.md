@@ -431,7 +431,7 @@ Through this project, I gained practical experience in:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/customer-analytics-and-sales-forecasting-system.git
+git clone https://github.com/Srikarsaitej/customer-analytics-and-sales-forecasting-system.git
 ```
 
 Navigate to project folder:
